@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade — Curticar</title>
+    <style>
+        body { font-family: -apple-system, system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+        h1 { font-size: 1.5em; }
+        h2 { font-size: 1.2em; margin-top: 1.5em; }
+        a { color: #007AFF; }
+        ul { padding-left: 1.2em; }
+    </style>
+</head>
+<body>
+    <h1>Política de Privacidade — Curticar</h1>
+    <p><strong>Última atualização: July de 2026</strong></p>
+
+    <h2>1. Dados Coletados</h2>
+    <p>O Curticar coleta os seguintes dados para funcionamento do serviço:</p>
+    <ul>
+        <li><strong>Conta:</strong> endereço de e-mail (autenticação via Microsoft Entra External ID).</li>
+        <li><strong>Perfil:</strong> nome, CPF, endereço, bairro, cidade e coordenadas de busca.</li>
+        <li><strong>Verificação de identidade:</strong> foto de documento oficial (CNH, RG ou RNE/CRNM) e selfie — usados exclusivamente para validação de identidade.</li>
+        <li><strong>Anúncios:</strong> fotos do veículo, marca, modelo, ano, quilometragem, preço e descrição.</li>
+        <li><strong>Mensagens:</strong> conteúdo das conversas entre usuários dentro do app.</li>
+        <li><strong>Interações:</strong> curtidas, matches e bloqueios.</li>
+        <li><strong>Notificações push:</strong> token do dispositivo para envio de alertas (via Expo Push API).</li>
+    </ul>
+
+    <h2>2. Finalidade do Tratamento</h2>
+    <ul>
+        <li><strong>Autenticação:</strong> permitir login seguro via Microsoft Entra.</li>
+        <li><strong>Matching:</strong> exibir anúncios de veículos próximos à localização definida pelo usuário.</li>
+        <li><strong>Verificação:</strong> validar a identidade de vendedores para aumentar a confiança na plataforma.</li>
+        <li><strong>Comunicação:</strong> permitir mensagens entre compradores e vendedores.</li>
+        <li><strong>Notificações:</strong> alertar sobre novos matches e mensagens.</li>
+        <li><strong>Moderação:</strong> processar denúncias de conteúdo inadequado e proteger a comunidade.</li>
+    </ul>
+
+    <h2>3. Retenção e Exclusão de Dados</h2>
+    <p><strong>Documentos de verificação:</strong> as fotos de documento e selfie são apagadas após a conclusão da análise de verificação (aprovada ou rejeitada). Elas não são exibidas a outros usuários nem usadas para qualquer outro fim.</p>
+    <p><strong>Exclusão de conta:</strong> o usuário pode excluir sua conta a qualquer momento dentro do app (Configurações → Excluir conta). A exclusão remove permanentemente:</p>
+    <ul>
+        <li>Perfil e dados pessoais</li>
+        <li>Todos os anúncios e fotos associadas</li>
+        <li>Histórico de mensagens, matches e curtidas</li>
+        <li>Token de notificação push</li>
+    </ul>
+    <p>Também é possível solicitar a exclusão enviando um e-mail para <a href="mailto:suporte@carmatch.com.br">suporte@carmatch.com.br</a>.</p>
+
+    <h2>4. Serviços de Terceiros</h2>
+    <p>O Curticar utiliza os seguintes serviços:</p>
+    <ul>
+        <li><strong>Microsoft Entra External ID (CIAM)</strong> — autenticação e gestão de identidade. <a href="https://learn.microsoft.com/entra/external-id/privacy">Política de privacidade</a></li>
+        <li><strong>Microsoft Azure (Cosmos DB, Blob Storage, Functions)</strong> — armazenamento de dados e execução de backend. <a href="https://learn.microsoft.com/azure/compliance/">Compliance Azure</a></li>
+        <li><strong>Expo Push API</strong> — envio de notificações push. <a href="https://expo.dev/privacy">Política de privacidade</a></li>
+        <li><strong>OpenStreetMap / Nominatim</strong> — geocodificação de endereços. <a href="https://operations.osmfoundation.org/policies/nominatim/">Política de uso</a></li>
+    </ul>
+
+    <h2>5. Segurança</h2>
+    <p>Os dados são armazenados no Microsoft Azure com criptografia em repouso e em trânsito. As credenciais de acesso são gerenciadas pelo Microsoft Entra External ID. Tokens de autenticação são armazenados no SecureStore do iOS (Keychain).</p>
+
+    <h2>6. Seus Direitos (LGPD)</h2>
+    <p>De acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você tem direito a:</p>
+    <ul>
+        <li>Acesso aos seus dados pessoais</li>
+        <li>Correção de dados incompletos, inexatos ou desatualizados</li>
+        <li>Exclusão dos dados (exceto quando a retenção for obrigatória por lei)</li>
+        <li>Revogação do consentimento a qualquer momento</li>
+    </ul>
+    <p>Para exercer esses direitos, entre em contato: <a href="mailto:suporte@carmatch.com.br">suporte@carmatch.com.br</a></p>
+
+    <h2>7. Contato</h2>
+    <p>Dúvidas sobre esta política: <a href="mailto:suporte@carmatch.com.br">suporte@carmatch.com.br</a></p>
+</body>
+</html>
